@@ -1,0 +1,38 @@
+{
+  "name": "archsi-wuhan-station-fm",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "server:dev": "node server/src/server.js",
+    "server:verify": "node server/scripts/verify-overview.js",
+    "server:verify:park": "node server/scripts/verify-park.js",
+    "server:verify:building": "node server/scripts/verify-building.js",
+    "server:verify:document": "node server/scripts/verify-document.js",
+    "server:verify:model": "node server/scripts/verify-model.js",
+    "server:verify:alert": "node server/scripts/verify-alert.js",
+    "server:verify:device": "node server/scripts/verify-device.js",
+    "server:verify:lease": "node server/scripts/verify-lease.js",
+    "server:verify:energy": "node server/scripts/verify-energy.js",
+    "server:verify:miniapp": "node server/scripts/verify-miniapp.js",
+    "server:verify:cim": "node server/scripts/verify-cim.js",
+    "server:verify:auth": "node server/scripts/verify-auth.js",
+    "server:verify:realtime": "node server/scripts/verify-realtime.js",
+    "verify:all": "node scripts/verify-all.js"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^7.6.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.3",
+    "typescript": "^5.6.3",
+    "vite": "^5.4.10"
+  }
+}
